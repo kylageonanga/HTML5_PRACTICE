@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, nav, section, article, aside, footer {
+    border: 1px solid #333;
+    padding: 10px;
+    margin: 5px;
+}
+
+header {
+    background: pink;
+    text-align: center;
+}
+
+nav {
+    background: lightpink;
+    text-align: center;
+}
+
+section {
+    background: pink;
+    float: left;
+    width: 60%;
+    box-sizing: border-box;
+}
+
+section h2 {
+    background: lightpink;
+    margin: 0;
+    padding: 5px;
+}
+
+article {
+    background: pink;
+    margin-top: 5px;
+    padding: 10px;
+}
+
+aside {
+    background: pink;
+    float: left;
+    width: 35%;
+    box-sizing: border-box;
+    margin-left: 5px;
+    padding: 10px;
+}
+
+footer {
+    background: pink;
+    clear: both; /* keeps footer below section and aside */
+    text-align: center;
+}
+ 
